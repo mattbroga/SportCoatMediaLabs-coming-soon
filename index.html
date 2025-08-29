@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon</title>
+    <style>
+        /* Basic reset for margins and box-sizing */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            height: 100%;
+            font-family: Arial, sans-serif;
+        }
+
+        .hero-container {
+            /* Set the height to fill the entire viewport */
+            height: 100vh; 
+            
+            /* --- IMPORTANT: REPLACE THIS URL --- */
+            background-image: url('images/Gemini_Generated_Image_SportCoatMediaLabs_microphone.png'); 
+            /* ------------------------------------ */
+
+            /* Make the background image cover the entire container */
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+
+            /* Flexbox properties to center the text */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            /* Ensure the text is on top of the background */
+            position: relative; 
+        }
+
+        /* A semi-transparent overlay to make text more readable */
+        .hero-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.5); /* Black with 50% opacity */
+        }
+
+        .hero-text {
+            color: white;
+            font-size: 4rem; /* Large font size */
+            font-weight: bold;
+            text-align: center;
+            
+            /* Add a shadow for better readability */
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+
+            /* Make sure text is above the overlay */
+            position: relative; 
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero-container">
+        <h1 class="hero-text">
+            Coming Soon
+        </h1>
+    </div>
+
+</body>
+</html>
